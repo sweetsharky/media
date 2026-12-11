@@ -9,8 +9,7 @@
 			"name":"Scene",
 			"nodes":[
 				48,
-				49,
-				55
+				54
 			]
 		}
 	],
@@ -510,37 +509,28 @@
 		},
 		{
 			"mesh":21,
-			"name":"Cube",
-			"scale":[
-				1,
-				1,
-				7.699999809265137
-			]
-		},
-		{
-			"mesh":22,
 			"name":"Planking_Ship Oak Aged_0.001"
 		},
 		{
-			"mesh":23,
+			"mesh":22,
 			"name":"Planking_Ship Oak Aged_0.002"
 		},
 		{
 			"children":[
-				50,
-				51
+				49,
+				50
 			],
 			"name":"Planking.001"
 		},
 		{
 			"children":[
-				52
+				51
 			],
 			"name":"RootNode.001"
 		},
 		{
 			"children":[
-				53
+				52
 			],
 			"name":"Gislinge_Boat.fbx.001",
 			"rotation":[
@@ -552,7 +542,7 @@
 		},
 		{
 			"children":[
-				54
+				53
 			],
 			"name":"Sketchfab_model_bearbeitete_Planken",
 			"rotation":[
@@ -919,7 +909,7 @@
 			]
 		},
 		{
-			"name":"Cube.001",
+			"name":"Planking_Ship Oak Aged_0.001",
 			"primitives":[
 				{
 					"attributes":{
@@ -927,20 +917,7 @@
 						"NORMAL":84,
 						"TEXCOORD_0":85
 					},
-					"indices":86
-				}
-			]
-		},
-		{
-			"name":"Planking_Ship Oak Aged_0.001",
-			"primitives":[
-				{
-					"attributes":{
-						"POSITION":87,
-						"NORMAL":88,
-						"TEXCOORD_0":89
-					},
-					"indices":90,
+					"indices":86,
 					"material":2
 				}
 			]
@@ -950,11 +927,11 @@
 			"primitives":[
 				{
 					"attributes":{
-						"POSITION":91,
-						"NORMAL":92,
-						"TEXCOORD_0":93
+						"POSITION":87,
+						"NORMAL":88,
+						"TEXCOORD_0":89
 					},
-					"indices":94,
+					"indices":90,
 					"material":2
 				}
 			]
@@ -1742,40 +1719,6 @@
 		{
 			"bufferView":83,
 			"componentType":5126,
-			"count":24,
-			"max":[
-				1,
-				1,
-				1
-			],
-			"min":[
-				-1,
-				-1,
-				-1
-			],
-			"type":"VEC3"
-		},
-		{
-			"bufferView":84,
-			"componentType":5126,
-			"count":24,
-			"type":"VEC3"
-		},
-		{
-			"bufferView":85,
-			"componentType":5126,
-			"count":24,
-			"type":"VEC2"
-		},
-		{
-			"bufferView":86,
-			"componentType":5123,
-			"count":36,
-			"type":"SCALAR"
-		},
-		{
-			"bufferView":87,
-			"componentType":5126,
 			"count":1838,
 			"max":[
 				86.38724517822266,
@@ -1790,25 +1733,25 @@
 			"type":"VEC3"
 		},
 		{
-			"bufferView":88,
+			"bufferView":84,
 			"componentType":5126,
 			"count":1838,
 			"type":"VEC3"
 		},
 		{
-			"bufferView":89,
+			"bufferView":85,
 			"componentType":5126,
 			"count":1838,
 			"type":"VEC2"
 		},
 		{
-			"bufferView":90,
+			"bufferView":86,
 			"componentType":5123,
 			"count":6774,
 			"type":"SCALAR"
 		},
 		{
-			"bufferView":91,
+			"bufferView":87,
 			"componentType":5126,
 			"count":1842,
 			"max":[
@@ -1824,19 +1767,19 @@
 			"type":"VEC3"
 		},
 		{
-			"bufferView":92,
+			"bufferView":88,
 			"componentType":5126,
 			"count":1842,
 			"type":"VEC3"
 		},
 		{
-			"bufferView":93,
+			"bufferView":89,
 			"componentType":5126,
 			"count":1842,
 			"type":"VEC2"
 		},
 		{
-			"bufferView":94,
+			"bufferView":90,
 			"componentType":5123,
 			"count":6774,
 			"type":"SCALAR"
@@ -2343,74 +2286,50 @@
 		},
 		{
 			"buffer":0,
-			"byteLength":288,
+			"byteLength":22056,
 			"byteOffset":914884,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":288,
-			"byteOffset":915172,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":192,
-			"byteOffset":915460,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":72,
-			"byteOffset":915652,
-			"target":34963
-		},
-		{
-			"buffer":0,
 			"byteLength":22056,
-			"byteOffset":915724,
-			"target":34962
-		},
-		{
-			"buffer":0,
-			"byteLength":22056,
-			"byteOffset":937780,
+			"byteOffset":936940,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":14704,
-			"byteOffset":959836,
+			"byteOffset":958996,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":13548,
-			"byteOffset":974540,
+			"byteOffset":973700,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":22104,
-			"byteOffset":988088,
+			"byteOffset":987248,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":22104,
-			"byteOffset":1010192,
+			"byteOffset":1009352,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":14736,
-			"byteOffset":1032296,
+			"byteOffset":1031456,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":13548,
-			"byteOffset":1047032,
+			"byteOffset":1046192,
 			"target":34963
 		}
 	],
@@ -2422,7 +2341,7 @@
 	],
 	"buffers":[
 		{
-			"byteLength":1060580,
+			"byteLength":1059740,
 			"uri":"gislinge_vikingBoat_mit_orbAnker.bin"
 		}
 	]
